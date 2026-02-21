@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Deployment time tracker — see when this app was last deployed." />
+  <title>Deployment Timer</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <main class="container">
+    <div class="card glass">
+      <div class="pulse-dot"></div>
+      <p class="label">Deployed</p>
+      <h1 class="date" id="deploy-date"></h1>
+      <p class="time" id="deploy-time"></p>
+      <div class="divider"></div>
+      <p class="elapsed-label">Time since deployment</p>
+      <div class="elapsed" id="elapsed"></div>
+    </div>
+    <footer class="footer">Built with Vite</footer>
+  </main>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
